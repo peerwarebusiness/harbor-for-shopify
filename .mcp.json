@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "harbor": {
+      "type": "http",
+      "url": "https://harbor.peerware.site/mcp"
+    }
+  }
+}

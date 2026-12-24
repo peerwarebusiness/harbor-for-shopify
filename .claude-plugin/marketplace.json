@@ -1,0 +1,18 @@
+{
+  "name": "peerware",
+  "owner": {
+    "name": "Peerware Ltd",
+    "url": "https://peerware.site"
+  },
+  "metadata": {
+    "description": "Plugins by Peerware Ltd",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "peerware-harbor",
+      "source": "./",
+      "description": "Read and edit a Shopify store from Claude. By default you see a change before it is saved, and most changes can be undone. Includes seven skills for everyday store work."
+    }
+  ]
+}
