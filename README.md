@@ -79,6 +79,20 @@ Then type `/mcp`, pick **harbor**, and sign in.
 
 More are on the [prompts page](https://harbor.peerware.site/ai-prompts-for-shopify).
 
+## The 36 tools
+
+| Area | Read | Edit |
+| --- | --- | --- |
+| Products and collections | `search_products`, `get_product`, `list_collections`, `get_collection` | `update_products`, `update_variants`, `adjust_prices`, `create_product`, `set_metafields`, `update_image_alt_text`, `create_collection`, `update_collection` |
+| Inventory | `get_inventory`, `list_locations` | `set_inventory` |
+| Orders and sales | `search_orders`, `get_order`, `summarize_sales` | `update_order` |
+| Discounts | `list_discounts`, `get_discount` | `create_discount_code`, `set_discount_status` |
+| Pages, blog posts and redirects | `list_content`, `get_content` | `create_page`, `update_page`, `create_article`, `update_article`, `create_redirects` |
+| The store and past changes | `get_store_info`, `list_changes`, `get_change` | `apply_change`, `discard_change`, `undo_change` |
+
+An editing tool prepares a change and returns the old and the new values. `apply_change` saves it, unless you chose to
+approve changes in Shopify admin or to have them saved at once. `undo_change` reverses most applied changes.
+
 ## What Harbor can and cannot do
 
 - Each area of the store has its own setting: off, read only, or read and edit. Everything starts as read only.
