@@ -70,6 +70,10 @@ Then type `/mcp`, pick **harbor**, and sign in.
 | `weekly-sales-brief` | Compares the last seven complete days with the week before | No |
 | `plan-a-sale` | Prepares lower prices or a discount code, and says how to end the sale | Yes. It shows you the changes first |
 
+The plugin is seven text instructions and one connection, to `https://harbor.peerware.site/mcp`. It has no scripts or
+hooks and downloads nothing. Your AI app's requests go to Harbor, which carries them out in your Shopify store. The
+[privacy policy](https://harbor.peerware.site/privacy) says what Harbor stores, and for how long.
+
 ## Things to ask
 
 - What were my ten best sellers in the last 30 days, and how many of each do I have left in stock?
