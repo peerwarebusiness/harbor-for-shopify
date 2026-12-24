@@ -1,8 +1,8 @@
 {
   "name": "peerware-harbor",
-  "displayName": "Harbor by Peerware",
-  "version": "1.0.2",
-  "description": "Read and edit a Shopify store from Claude. By default you see a change before it is saved, and most changes can be undone. Includes seven skills for everyday store work. Needs the Harbor app in the store.",
+  "displayName": "Harbor for Shopify",
+  "version": "1.0.3",
+  "description": "Ask Claude about your Shopify store, or have it make changes. Harbor reads products, stock, orders and sales, and edits prices, SEO text, discounts, pages and blog posts. By default you see the old and new values first, and most changes can be undone. Includes seven skills for everyday store work, such as a store check-up, a weekly sales brief and a low stock report. Needs the Harbor app in the store, which has a free plan.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Peerware Ltd",
