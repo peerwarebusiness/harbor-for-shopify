@@ -13,8 +13,8 @@ service, so there is nothing to run on your computer.
 
 1. **Harbor in your Shopify store.** Install it from the [Shopify App Store](https://apps.shopify.com/harbor). There is a
    free plan.
-2. **An AI app that can add a remote MCP server.** Many apps call this a custom connector, and some offer it only on
-   certain plans.
+2. **An AI app that can connect to a remote MCP server.** Claude lists Harbor in its directory. Other apps call this a
+   custom connector or an MCP server, and some offer it only on certain plans.
 
 ## Connect
 
@@ -32,7 +32,7 @@ use the address before that.
 
 | App | What to do |
 | --- | --- |
-| Claude | [Add Harbor to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Harbor&connectorUrl=https%3A%2F%2Fharbor.peerware.site%2Fmcp), check the name and address, then add it |
+| Claude | Open [Harbor in Claude's directory](https://claude.ai/directory/connectors/harbor-for-shopify) while signed in to Claude, and connect it there |
 | Claude Code | Use the plugin below, or `claude mcp add --transport http harbor https://harbor.peerware.site/mcp` |
 | ChatGPT | Follow the [ChatGPT guide](https://harbor.peerware.site/connect-chatgpt-to-shopify). Which plans can add a server is OpenAI's choice |
 | Codex | `codex mcp add harbor --url https://harbor.peerware.site/mcp`, then `codex mcp login harbor` |
