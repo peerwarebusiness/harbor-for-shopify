@@ -1,4 +1,4 @@
-# Harbor for Shopify
+# Harbor
 
 Harbor connects the AI app you already use, such as Claude or ChatGPT, to your Shopify store. Ask it about products, stock,
 orders and sales, or have it edit prices, SEO text, discounts and pages.
