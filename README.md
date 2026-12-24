@@ -1,64 +1,37 @@
 # Harbor for Shopify
 
-Harbor connects the AI app you already use, such as Claude, ChatGPT or Cursor, to your Shopify store. Ask it about
-products, stock, orders and sales, or have it edit prices, SEO text, discounts and pages.
+Harbor connects the AI app you already use, such as Claude or ChatGPT, to your Shopify store. Ask it about products, stock,
+orders and sales, or have it edit prices, SEO text, discounts and pages.
 
 By default, a change shows the old and the new values before it is saved. You can also make changes wait for your approval
 in Shopify admin. Most changes can be undone later from the activity log.
 
-This repository holds what you need to connect, and seven free skills for everyday store work. Harbor itself is a hosted
-service, so there is nothing to run on your computer.
+This page explains how to connect, and lists seven free skills for everyday store work. Harbor itself is a hosted service,
+so there is nothing to run on your computer.
 
 ## What you need
 
-1. **Harbor in your Shopify store.** Install it from the [Shopify App Store](https://apps.shopify.com/harbor). There is a
-   free plan.
-2. **An AI app that can connect to a remote MCP server.** Claude lists Harbor in its directory. Other apps call this a
-   custom connector or an MCP server, and some offer it only on certain plans.
+1. **The Harbor app in your Shopify store.** It is on the [Shopify App Store](https://apps.shopify.com/harbor), and there
+   is a free plan.
+2. **An AI app that can connect to a remote MCP server.** Some AI apps offer this only on certain plans.
 
 ## Connect
 
-The address:
-
-```
-https://harbor.peerware.site/mcp
-```
-
-It signs in to the store you used last in Shopify. If you have more than one store, copy the address of the right one from
-Harbor's Home page in that store.
+Harbor's address is `https://harbor.peerware.site/mcp`. It signs in to the store you used last in Shopify. If you have
+more than one store, copy the address of the right one from Harbor's Home page in that store.
 
 The first time, your AI app opens Shopify, and Harbor asks you to approve the connection inside your admin. Nothing can
 use the address before that.
 
-| App | What to do |
-| --- | --- |
-| Claude | Open [Harbor in Claude's directory](https://claude.ai/directory/connectors/harbor-for-shopify) while signed in to Claude, and connect it there |
-| Claude Code | Use the plugin below, or `claude mcp add --transport http harbor https://harbor.peerware.site/mcp` |
-| ChatGPT | Follow the [ChatGPT guide](https://harbor.peerware.site/connect-chatgpt-to-shopify). Which plans can add a server is OpenAI's choice |
-| Codex | `codex mcp add harbor --url https://harbor.peerware.site/mcp`, then `codex mcp login harbor` |
-| VS Code | Run **MCP: Add Server**, choose HTTP, and paste the address |
-| Cursor | Add the block below to `mcp.json` |
+- **Claude:** the [Claude guide](https://harbor.peerware.site/connect-claude-to-shopify) has the steps.
+- **ChatGPT:** the [ChatGPT guide](https://harbor.peerware.site/connect-chatgpt-to-shopify) has the steps. Which plans can
+  connect to a server is OpenAI's choice.
+- **Any other AI app:** [Harbor's guide](https://harbor.peerware.site/docs) has the steps for the common ones.
 
-```json
-{
-  "mcpServers": {
-    "harbor": { "url": "https://harbor.peerware.site/mcp" }
-  }
-}
-```
+## The plugin for Claude
 
-Steps for every app are in the [setup guide](https://harbor.peerware.site/docs).
-
-## The plugin for Claude Code
-
-It adds the connection and the skills in one go:
-
-```
-/plugin marketplace add peerwarebusiness/harbor-for-shopify
-/plugin install peerware-harbor@peerware
-```
-
-Then type `/mcp`, pick **harbor**, and sign in.
+The plugin brings the connection and these seven skills. [Harbor's guide](https://harbor.peerware.site/docs#plugin) says how
+to add it.
 
 | Skill | What it does | Changes the store |
 | --- | --- | --- |
@@ -70,8 +43,8 @@ Then type `/mcp`, pick **harbor**, and sign in.
 | `weekly-sales-brief` | Compares the last seven complete days with the week before | No |
 | `plan-a-sale` | Prepares lower prices or a discount code, and says how to end the sale | Yes. It shows you the changes first |
 
-The plugin is seven text instructions and one connection, to `https://harbor.peerware.site/mcp`. It has no scripts or
-hooks and downloads nothing. Your AI app's requests go to Harbor, which carries them out in your Shopify store. The
+The plugin is seven text instructions and one connection, to `https://harbor.peerware.site/mcp`. It runs no code on your
+computer and connects to nothing else. Claude's requests go to Harbor, which carries them out in your Shopify store. The
 [privacy policy](https://harbor.peerware.site/privacy) says what Harbor stores, and for how long.
 
 ## Things to ask
@@ -99,7 +72,7 @@ approve changes in Shopify admin or to have them saved at once. `undo_change` re
 
 ## What Harbor can and cannot do
 
-- Each area of the store has its own setting: off, read only, or read and edit. Everything starts as read only.
+- You choose for each area of the store: off, read only, or read and edit. Everything starts as read only.
 - Customer names, email addresses, phone numbers and street addresses are not passed to your AI app. Order
   notes, tags, discount codes and tracking numbers are passed as written.
 - Orders go back 60 days.
@@ -108,7 +81,7 @@ approve changes in Shopify admin or to have them saved at once. `undo_change` re
 
 ## Help
 
-Read the [setup guide](https://harbor.peerware.site/docs) or open an issue here. Please keep store data out of issues.
+Read [Harbor's guide](https://harbor.peerware.site/docs) or open an issue here. Please keep store data out of issues.
 To report a security problem, follow the [privacy policy](https://harbor.peerware.site/privacy#security) instead.
 
-The files in this repository are under the MIT license. Harbor is made by Peerware Ltd. It is an independent product, not affiliated with or endorsed by Shopify, Anthropic or OpenAI.
+The files here are under the MIT license. Harbor is made by Peerware Ltd. It is an independent product, not affiliated with or endorsed by Shopify, Anthropic or OpenAI.

@@ -1,7 +1,7 @@
 {
   "name": "peerware-harbor",
   "displayName": "Harbor by Peerware",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read and edit a Shopify store from Claude. By default you see a change before it is saved, and most changes can be undone. Includes seven skills for everyday store work. Needs the Harbor app in the store.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
